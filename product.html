@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrendStore</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" href="style.css  ">
+</head>
+<style>
+  body {
+    background-color: #0f0f0f;
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #855959 !important;
+    border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+}
+.navbar .nav-link,
+.navbar .navbar-brand {
+    color: #d4af37 !important;
+}
+.navbar .nav-link:hover {
+    color: #9b6767 !important;
+}
+
+/* Heading */
+h2 {
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+/* Product card */
+.product-card {
+    background: #151515;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(255, 215, 0, 0.15);
+}
+
+/* Image */
+.product-img {
+    height: 200px;
+    object-fit: contain;
+    padding: 15px;
+    background: #111;
+}
+
+/* Title */
+.product-title {
+    font-size: 14px;
+    color: #ca9b9b;
+    height: 40px;
+    overflow: hidden;
+}
+
+/* Price */
+.product-price {
+    color: #d4af37;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+/* Card background + border */
+.product-card {
+    background: linear-gradient(145deg, #121212, #1c1c1c);
+    border: 1px solid rgba(212, 175, 55, 0.15);
+    border-radius: 12px;
+}
+
+/* Image background */
+.product-img {
+    background: #0d0d0d;
+}
+
+/* Title color */
+.product-title {
+    color: #e6e6e6;
+}
+
+/* Price color (highlight) */
+.product-price {
+    color: #d4af37;
+}
+
+/* Button colors */
+.product-card .btn {
+    background-color: transparent;
+    border: 1px solid #d4af37;
+    color: #d4af37;
+}
+
+.product-card .btn:hover {
+    background-color: #d4af37;
+    color: #000;
+}
+</style>
+<body>
+ 
+
+<!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand tr" href="#">TrendStore</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="product.html">Products</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+        
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="product-header text-center">
+  <h2 class="product-title-main">Our Collection</h2>
+  <p class="product-subtitle">Explore premium watches crafted for style and precision</p>
+</div>
+<div class="container mt-4">
+  
+  <div class="row" id="productContainer"></div>
+</div>
+
+
+<script>
+  
+
+
+async function fetchProducts() {
+  try {
+    const res = await fetch("https://fakestoreapi.com/products");
+    const data = await res.json();
+
+    const container = document.getElementById("productContainer");
+        
+    data.forEach(product => {
+      container.innerHTML += `
+        <div class="col-md-4 mb-3">
+          <div class="card h-10">
+            <img src="${product.image}" class="card-img-top" style="height:200px; object-fit:contain; ">
+            <div class="card-body">
+              <h6>${product.title}</h6>
+              <p>$${product.price}</p>
+            </div>
+          </div>
+        </div>
+      `;
+    });
+
+  } catch (error) {
+    console.log("Error:", error);
+  }
+}
+
+fetchProducts();
+
+
+</script>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>

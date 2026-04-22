@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrendStore</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" href="style.css">
+</head>
+<style>
+    body {
+    background-color: #0f0f0f;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #111 !important;
+    border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+}
+.navbar .nav-link,
+.navbar .navbar-brand {
+    color: #d4af37 !important;
+}
+.navbar .nav-link:hover {
+    color: #ffffff !important;
+}
+
+/* Form container */
+.form-wrapper {
+    width: 100%;
+    max-width: 500px;
+    background: #151515;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.08);
+}
+
+/* Heading */
+.form-title {
+    color: #d4af37;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+.form-control {
+    background-color: #c29191 !important;
+    color: #fff !important;
+    border: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.form-control:focus {
+    border-color: #d4af37;
+    box-shadow: none;
+}
+
+/* Labels */
+.form-label {
+    color: #bbb;
+}
+
+/* Button */
+.btn-submit {
+    background-color: #d4af37;
+    color: #000;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #b89d2a;
+}
+</style>
+
+<body>
+
+<!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand trend " href="index.html">TrendStore</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="product.html">Products</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+        
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- 
+<div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">Name</label>
+  <input type="text" class="form-control" id="exampleFormControlInput1" placeholder=" ">
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Email</label>
+  <input type="email" class="form-control" id="exampleFormControlTextarea1" rows="3"></input>
+</div>
+
+<div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Feedback</label>
+  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+</div> -->
+
+
+<!-- <div class="mb-3"> <label for="name" class="form-label">Name</label>
+     <input type="text" class="form-control bg-dark text-white border-0" id="name" placeholder="Enter your name">
+     </div>
+      <div class="mb-3"> <label for="email" class="form-label">Email</label>
+         <input type="email" class="form-control bg-dark text-white border-0" id="email" placeholder="Enter your email"> 
+        </div> 
+        <div class="mb-3"> <label for="feedback" class="form-label">Feedback</label>
+             <textarea class="form-control bg-dark text-white border-0" id="feedback" rows="3" placeholder="Write your feedback"></textarea>
+             </div>
+              <button type="submit" class="btn w-100" style="background-color: rgb(157, 154, 139); color: black;"> Send Message </button> -->
+
+
+<div class="d-flex justify-content-center align-items-center" style="min-height: 100vh;">
+  <div class="w-50">
+
+    <div class="mb-3">
+      <label for="name" class="form-label text-white">Name</label>
+      <input type="text" class="form-control bg-dark text-white border-0" id="name" placeholder="Enter your name">
+    </div>
+
+    <div class="mb-3">
+      <label for="email" class="form-label text-white">Email</label>
+      <input type="email" class="form-control bg-dark text-white border-0" id="email" placeholder="Enter your email">
+    </div>
+
+    <div class="mb-3">
+      <label for="feedback" class="form-label text-white">Feedback</label>
+      <textarea class="form-control bg-dark text-white border-0" id="feedback" rows="3" placeholder="Write your feedback"></textarea>
+    </div>
+
+    <button type="submit" class="btn w-100" style="background-color: rgb(184, 162, 52); color: black;">
+      Send Message
+    </button>
+
+  </div>
+</div>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>
